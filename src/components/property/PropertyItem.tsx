@@ -1,4 +1,5 @@
-import { getAllProperty } from "@/lib/api/property";
+import { getAllProperty } from "@/lib/api/property"; 
+
 import PropertyCard from "./PropertyCard";
 import PropertyHeader from "./PropertyHeader";
 
@@ -51,3 +52,4 @@ const PropertyItem = async ({ searchParams }: Props) => {
 };
 
 export default PropertyItem;
+

@@ -29,7 +29,7 @@ const CallToAction = () => {
                         <div className="mt-8 space-y-4">
                             <div className="flex items-center gap-3">
                                 <Phone className="h-5 w-5 text-blue-600" />
-                                <span>+880 1712-345678</span>
+                                <span>+880 1881258040</span>
                             </div>
 
                             <div className="flex items-center gap-3">

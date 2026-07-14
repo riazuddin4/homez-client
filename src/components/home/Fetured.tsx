@@ -1,9 +1,14 @@
-import { getAllProperty } from "@/lib/api/property";
+import { getAllProperty, Property } from "@/lib/api/property";
 import Link from "next/link";
 import FeaturedCarousel from "./FeaturedCarousel";
+// import { useEffect, useState } from "react";
 
 const Featured = async () => {
-    
+    // const [products, setProducts] = useState<Property[]>([]);
+    // const [loading, setLoading] = useState(true);
+
+
+   
 
     const result = await getAllProperty(
         "active",
@@ -11,6 +16,21 @@ const Featured = async () => {
         8,
         true
     );
+    // useEffect(() => {
+    //     async function fetchProducts() {
+    //         try {
+    //             const res = await fetch("/api/all-properties");
+    //             const data = await res.json();
+    //             setProducts(data);
+    //         } catch (error) {
+    //             console.error(error);
+    //         } finally {
+    //             setLoading(false);
+    //         }
+    //     }
+
+    //     fetchProducts();
+    // }, []);
 
 
     return (
@@ -50,7 +70,7 @@ const Featured = async () => {
 
             </div>
 
-            <FeaturedCarousel properties={result.data}/>
+            <FeaturedCarousel properties={result.data} />
 
         </section>
     );

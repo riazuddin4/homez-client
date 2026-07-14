@@ -1,6 +1,7 @@
 
 
 const baseUrl = process.env.NEXT_PUBLIC_SERVER_URL;
+// const baseUrl = "http://localhost:5000";
 
 // types/property.ts
 
@@ -62,7 +63,7 @@ export const getAllProperty = async (
   }
 
   const res = await fetch(
-    `${baseUrl}/api/all-properties?${params.toString()}`,
+    `${baseUrl}/api/all-properties`,
     {
       cache: "no-store",
     }
@@ -74,6 +75,51 @@ export const getAllProperty = async (
 
   return res.json();
 };
+
+// export const getAllProperty = async (
+//   isActive: "active" | "inactive" = "active",
+//   page = 1,
+//   limit = 12,
+//   featured?: boolean,
+//   search?: string,
+//   type?: string,
+//   sort?: "newest" | "low-high" | "high-low"
+// ): Promise<PropertyResponse> => {
+//   const params = new URLSearchParams({
+//     isActive,
+//     page: page.toString(),
+//     limit: limit.toString(),
+//   });
+
+//   if (featured !== undefined) {
+//     params.append("featured", String(featured));
+//   }
+
+//   if (search?.trim()) {
+//     params.append("search", search.trim());
+//   }
+
+//   if (type && type !== "all") {
+//     params.append("type", type);
+//   }
+
+//   if (sort && sort !== "newest") {
+//     params.append("sort", sort);
+//   }
+
+//   const res = await fetch(
+//     `${baseUrl}/api/all-properties?${params.toString()}`,
+//     {
+//       cache: "no-store",
+//     }
+//   );
+
+//   if (!res.ok) {
+//     throw new Error("Failed to fetch properties");
+//   }
+
+//   return res.json();
+// };
 
 
 // property details page API

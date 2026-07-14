@@ -14,7 +14,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { ImagePlus, X, Building2, DollarSign, MapPin, Calendar, BedDouble, Bath, Square, Car } from "lucide-react";
+import { ImagePlus, X, Building2, DollarSign, MapPin, BedDouble, Bath, Square, Car } from "lucide-react";
 import { toast } from "react-toastify";
 
 const AddPropertyPage = () => {
