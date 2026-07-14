@@ -6,8 +6,8 @@
 ![Homez Banner](https://github.com/user-attachments/assets/34089fb0-0fc9-4340-8e19-873d9dad7854)
 ## ✨ Live Links
 
-- **🌐 Client (Frontend):** [https://homez-two.vercel.app](https://homez-two.vercel.app)
-- **🌐 Backend Server:** [https://homez-server-olive.vercel.app](https://homez-server-olive.vercel.app)
+- **🌐 Client (Frontend):** [https://homez-client.vercel.app/]
+- **🌐 Backend Server:** [https://homez-server-rho.vercel.app/]
 
 ---
 
@@ -54,10 +54,10 @@
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/homez.git
+git clone https://github.com/riazuddin4/homez-client
 cd homez
 npm install
-NEXT_PUBLIC_API_URL=https://homez-server-olive.vercel.app
+NEXT_PUBLIC_API_URL=https://homez-server-rho.vercel.app
 # Add other environment variables as needed
 npm run dev
 
